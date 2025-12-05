@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fontshare Satoshi for crisp Swiss-style typography */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap');
+
+:root {
+  --foreground-rgb: 244, 241, 232; /* off-white */
+  --background-start-rgb: 5, 6, 8; /* ink-black */
+  --background-end-rgb: 5, 6, 8; /* ink-black */
+
+  /* Design Tokens */
+  --color-ink-black: #050608;
+  --color-off-white: #F4F1E8;
+  --color-signal-red: #FF4338;
+  --color-neutral-dark: #1A1B1D;
+  --color-neutral-light: #EAE8DE;
+  --font-sans: 'Satoshi', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: var(--color-ink-black);
+  font-family: var(--font-sans);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
