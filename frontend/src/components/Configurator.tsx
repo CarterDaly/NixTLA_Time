@@ -9,7 +9,7 @@ export type ForecastFormState = {
   horizon: number;
   freq: string;
   season_length: number | '';
-  fill_strategy: 'ffill' | 'bfill' | 'drop';
+  fill_strategy: 'ffill' | 'drop';
   unique_id: string;
   holdout_percent: number;
   model: {
@@ -384,7 +384,6 @@ const Configurator = ({
             <label className="text-sm font-medium text-off-white">Fill Strategy</label>
             <Select name="fill_strategy" value={formState.fill_strategy} onChange={handleInputChange} className="mt-1">
               <option value="ffill">Forward fill (default)</option>
-              <option value="bfill">Backward fill</option>
               <option value="drop">Drop missing</option>
             </Select>
           </div>
